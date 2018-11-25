@@ -13,8 +13,10 @@
 | Static        |
 | Lightning Rod |
 
+| **Evolves from** |
+|:-------------:|
+| Pikachu        |
+| **Evolves to** |
+| None        |
 
-| Evolves from| | |Pikachu |
-|:-------------:| |:-------------:| 
-|Evolves to     | |None    | 
 
