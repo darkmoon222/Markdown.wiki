@@ -1,20 +1,20 @@
-Raichu
+### Raichu
 
-| **Type**         |
+| **Type**  |
 |:-------------:|
 | Electric |
-|       |
-| are neat      |
+|             |
+| **Species**  |
+| Mouse Pokémon |
 
 
-| Are           |
+| **Abilities** |
 |:-------------:|
-| right-aligned |
-| centered      |
-| are neat      |
+| Static        |
+| Lightning Rod |
 
-| Are           |
-|:-------------:|
-| right-aligned |
-| centered      |
-| are neat      |
+
+| Evolves from| | |Pikachu |
+|:-------------:| |:-------------:| 
+|Evolves to     | |None    | 
+
