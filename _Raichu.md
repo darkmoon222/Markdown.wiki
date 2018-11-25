@@ -1,9 +1,9 @@
 Raichu
 
-| Type         |
+| **Type**         |
 |:-------------:|
-| right-aligned |
-| centered      |
+| Electric |
+|       |
 | are neat      |
 
 
