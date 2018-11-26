@@ -1,5 +1,6 @@
 ### Raichu
-https://github.com/darkmoon222/Markdown/blob/master/Wiki%20Resources/Raichu.png
+
+![](https://github.com/darkmoon222/Markdown/blob/master/Wiki%20Resources/Raichu.png)
 
 
 
