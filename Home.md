@@ -7,4 +7,4 @@ Es una de las dos posibles evoluciones de Pikachu y la forma habitual del Raichu
 
 [![](https://vignette.wikia.nocookie.net/es.pokemon/images/3/34/Raichu.png/revision/latest?cb=20160815220038)](_Raichu)
 
-[arg](_RaichuAlola)
+[Raichu Alola](_RaichuAlola)
