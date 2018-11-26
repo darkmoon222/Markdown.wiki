@@ -1,4 +1,6 @@
 ### Raichu
+![](https://github.com/darkmoon222/Markdown/blob/master/Raichu.png)
+
 
 
 * Estadística más fuerte: Velocidad
@@ -11,6 +13,5 @@
 |             |
 | **Species**  |
 | Mouse Pokémon |
-
 
 
